@@ -1,7 +1,7 @@
 # Formula 1
 ![Test](https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_3392/q_auto/v1740000000/trackside-images/2024/F1_Grand_Prix_of_United_States/2179833844.webp)
 
-I love Formula 1 and recently got my sister to watch the races with me and now she is hooked.
+I love **Formula 1** and recently got my sister to watch the races with me and now she is hooked.
 
 ## Free Practice Sessions
 In Formula 1, there are three practice sessions. Two on the Friday of a race weekend, and one on Saturday before qualifying. These practice sessions help the driver get a feel for the car, make adjustments as needed, and test different tires for the upcoming qualifying and race sessions.
